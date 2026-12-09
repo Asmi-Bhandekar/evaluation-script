@@ -22,7 +22,7 @@ if os.path.isfile(app_file):
     with open(app_file, "r") as file:
         code = file.read()
 
-    if "calculate_total" in code:
+    if "def calculate_total" in code:
         score += 30
         print("PASS: Required function exists")
     else:
