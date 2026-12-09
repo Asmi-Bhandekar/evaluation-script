@@ -46,4 +46,4 @@ with open("reports/evaluation-report.txt", "w") as report:
 print("Final Evaluation Score:", score)
 
 # Return success or failure
-sys.exit(0 if score >= 70 else 1)
+sys.exit(0 if score >= 85 else 1)
