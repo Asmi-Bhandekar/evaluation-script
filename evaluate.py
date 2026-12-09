@@ -12,7 +12,7 @@ score = 0
 
 # Check 1: Application file exists
 if os.path.isfile(app_file):
-    score += 40
+    score += 30
     print("PASS: Application file exists")
 else:
     print("FAIL: Application file is missing")
@@ -30,7 +30,7 @@ if os.path.isfile(app_file):
 
     # Check 3: Main function exists
     if "def main()" in code:
-        score += 30
+        score += 40
         print("PASS: Main function exists")
     else:
         print("FAIL: Main function is missing")
